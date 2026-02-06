@@ -1,0 +1,96 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0b57d0, #6aa4ff);
+  color: #fff;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: 0 20px 45px rgba(11, 87, 208, 0.25);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 0.85rem;
+  letter-spacing: 0.2px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.hero p {
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+
+.status {
+  margin-top: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.status::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.status.online::before {
+  background: #22c55e;
+}
+
+.status.offline::before {
+  background: #f97316;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 1.8rem;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #0f172a;
+}
+
+.card ul,
+.card ol {
+  margin: 1rem 0 0;
+  padding-right: 1.2rem;
+  line-height: 2;
+  color: #1e293b;
+}
+
+.card li::marker {
+  color: #0b57d0;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 2rem 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
